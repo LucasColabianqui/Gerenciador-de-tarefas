@@ -1,3 +1,30 @@
+# ✅ Gerenciador de Tarefas
+
+Aplicação full stack para criar, filtrar, atualizar e remover tarefas: frontend em **React** consumindo uma API REST em **Node.js + Express**, documentada com **Swagger** e com testes automatizados.
+
+## 📸 Telas
+
+![Interface do gerenciador com criação, filtros e lista de tarefas](docs/app.png)
+
+![Documentação da API no Swagger](docs/swagger.png)
+
+## ✨ Funcionalidades
+
+- Criar tarefas com título e descrição
+- Filtrar por status: pendente, em andamento ou concluída
+- Mudar o status e excluir tarefas
+- API REST documentada no Swagger (`/api-docs`)
+- Testes da API (Jest) e dos componentes React (Testing Library)
+
+## ▶️ Como rodar
+
+```bash
+cd backend && npm install && npm start      # API em http://localhost:3001
+cd frontend && npm install && npm start     # app em http://localhost:3000
+```
+
+---
+
 # Documentação de Arquitetura - Gerenciador de Tarefas
 
 Este documento detalha as decisões de arquitetura, propostas de evolução e um plano de distribuição de tarefas para o projeto Gerenciador de Tarefas.
